@@ -18,7 +18,7 @@
 | `src/plot/sampling.hpp`, `src/plot/sampling.cpp` | Вычисление точек графика и определение разрывов | `function.hpp` |
 | `src/plot/plot.hpp`, `src/plot/plot.cpp` | Построение графика в формате SVG | `function.hpp`, `sampling.hpp` |
 
-В `tests/` — тесты на GoogleTest/GoogleMock для всех пяти пунктов, в `examples/` — примеры использования.
+В `tests/` — тесты на GoogleTest/GoogleMock для всех пяти пунктов, в `main.cpp` — примеры использования.
 
 ## 2. D1. Создание функций
 
