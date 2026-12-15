@@ -1,5 +1,5 @@
-#include <functions/factory.hpp>
-#include <functions/operators.hpp>
+#include "core/factory.hpp"
+#include "expressions/operators.hpp"
 
 #include <gtest/gtest.h>
 

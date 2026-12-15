@@ -1,6 +1,6 @@
 #pragma once
 
-#include <functions/function.hpp>
+#include "../core/function.hpp"
 
 #include <cstddef>
 #include <vector>

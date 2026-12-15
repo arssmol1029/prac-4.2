@@ -1,8 +1,7 @@
 #pragma once
 
+#include "../core/function.hpp"
 #include "../core/function_impl.hpp"
-
-#include <functions/function.hpp>
 
 #include <format>
 #include <limits>

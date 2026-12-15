@@ -5,18 +5,18 @@
 | Модуль (файлы) | Ответственность | Зависит от |
 |---|---|---|
 | `src/core/function_impl.hpp` | Базовый класс `TImpl` для всех функций | — |
-| `include/functions/function.hpp`, `src/core/function.cpp` | Вызов `f(x)`, `GetDeriv()` и `ToString()` у `TFunction` | `function_impl.hpp` |
+| `src/core/function.hpp`, `src/core/function.cpp` | Вызов `f(x)`, `GetDeriv()` и `ToString()` у `TFunction` | `function_impl.hpp` |
 | `src/functions/ident.hpp` | Тождественная функция | `function_impl.hpp` |
 | `src/functions/constant.hpp` | Константа | `function_impl.hpp` |
 | `src/functions/power.hpp` | Степенная функция | `function_impl.hpp` |
 | `src/functions/exp.hpp` | Экспонента | `function_impl.hpp` |
 | `src/functions/polynomial.hpp` | Многочлен | `function_impl.hpp` |
-| `include/functions/factory.hpp`, `src/core/factory.cpp` | Создание функций по имени и параметрам | `function.hpp`, `ident.hpp`, `constant.hpp`, `power.hpp`, `exp.hpp`, `polynomial.hpp` |
+| `src/core/factory.hpp`, `src/core/factory.cpp` | Создание функций по имени и параметрам | `function.hpp`, `ident.hpp`, `constant.hpp`, `power.hpp`, `exp.hpp`, `polynomial.hpp` |
 | `src/expressions/expression_impl.hpp` | Реализация составных функций | `function.hpp`, `function_impl.hpp` |
-| `include/functions/operators.hpp`, `src/expressions/operators.cpp` | Арифметические операторы и обработка неподдерживаемых типов | `function.hpp`, `expression_impl.hpp` |
-| `include/functions/root_finder.hpp`, `src/algorithms/root_finder.cpp` | Поиск корня градиентным спуском | `function.hpp` |
+| `src/expressions/operators.hpp`, `src/expressions/operators.cpp` | Арифметические операторы и обработка неподдерживаемых типов | `function.hpp`, `expression_impl.hpp` |
+| `src/algorithms/root_finder.hpp`, `src/algorithms/root_finder.cpp` | Поиск корня градиентным спуском | `function.hpp` |
 | `src/plot/sampling.hpp`, `src/plot/sampling.cpp` | Вычисление точек графика и определение разрывов | `function.hpp` |
-| `include/functions/plot.hpp`, `src/plot/plot.cpp` | Построение графика в формате SVG | `function.hpp`, `sampling.hpp` |
+| `src/plot/plot.hpp`, `src/plot/plot.cpp` | Построение графика в формате SVG | `function.hpp`, `sampling.hpp` |
 
 В `tests/` — тесты на GoogleTest/GoogleMock для всех пяти пунктов, в `examples/` — примеры использования.
 
